@@ -34,4 +34,4 @@ This project focuses on predicting whether a customer of a financial institution
 Kaggle Machine Learning Competition
 
 ## Author
-Your Name
+Rohit Yadav
